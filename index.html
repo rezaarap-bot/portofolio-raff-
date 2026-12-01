@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Andi Asyraf Reza</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #20283a;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #67e8f9;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 24px;
+}
+
+.hero {
+    padding: 65px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background: linear-gradient(120deg, #e0f2fe, white);
+}
+
+.hero small {
+    color: #0284c7;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin: 14px 0;
+    color: #172554;
+}
+
+.hero h1 span {
+    color: #0284c7;
+}
+
+.hero p {
+    max-width: 550px;
+    line-height: 1.8;
+}
+
+.avatar {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: #172554;
+    color: #67e8f9;
+    border: 9px solid white;
+    display: grid;
+    place-items: center;
+    font-size: 58px;
+    font-weight: bold;
+}
+
+section {
+    padding: 58px 10%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 29px;
+    color: #172554;
+    margin-bottom: 28px;
+}
+
+.about {
+    max-width: 760px;
+    text-align: center;
+    line-height: 1.8;
+    margin: auto;
+    color: #526078;
+}
+
+.data {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.item {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px #1725540d;
+}
+
+.item b {
+    display: block;
+    color: #0284c7;
+    margin-bottom: 8px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.contact {
+    background: #172554;
+    color: white;
+    text-align: center;
+}
+
+.contact .heading {
+    color: white;
+}
+
+.contact p {
+    line-height: 1.9;
+    color: #dbeafe;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #0f172a;
+    color: white;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .data {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Andi Asyraf Reza.</div>
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#data">Data Diri</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="hero" id="beranda">
+    <div>
+        <small>HALO, SELAMAT DATANG DI WEBSITE SAYA</small>
+        <h1>Saya <span>Andi Asyraf Reza</span></h1>
+        <p>
+            Saya adalah seorang pelajar SMK Darussalam
+            Makassar dari jurusan Rekayasa Perangkat Lunak.
+            Saya tertarik mempelajari teknologi dan
+            membuat website.
+        </p>
+    </div>
+
+    <div class="avatar">AS</div>
+</div>
+
+<section id="tentang">
+    <h2 class="heading">Tentang Saya</h2>
+    <p class="about">
+        Perkenalkan, nama saya Andi Asyraf Reza.
+        Saat ini saya sedang menempuh pendidikan
+        di SMK Darussalam Makassar dengan jurusan
+        Rekayasa Perangkat Lunak (RPL).
+        Saya senang mempelajari hal baru,
+        terutama tentang komputer, pemrograman,
+        dan pengembangan website.
+    </p>
+</section>
+
+<section id="data">
+    <h2 class="heading">Data Diri</h2>
+
+    <div class="data">
+        <div class="item">
+            <b>Nama Lengkap</b>
+            Andi Asyraf Reza
+        </div>
+
+        <div class="item">
+            <b>Sekolah</b>
+            SMK Darussalam Makassar
+        </div>
+
+        <div class="item">
+            <b>Jurusan</b>
+            Rekayasa Perangkat Lunak
+        </div>
+
+        <div class="item">
+            <b>Status</b>
+            Pelajar
+        </div>
+
+        <div class="item">
+            <b>Hobi</b>
+            Belajar teknologi
+        </div>
+
+        <div class="item">
+            <b>Cita-cita</b>
+            Menjadi Web Developer
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="heading">Kemampuan Saya</h2>
+
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>MAIN GAME</span>
+        <span>DML/DDL</span>
+    </div>
+</section>
+
+<section class="contact" id="kontak">
+    <h2 class="heading">Terima Kasih</h2>
+    <p>Itulah sedikit informasi tentang diri saya.</p>
+    <p>Salam kenal, Andi Asyraf Reza.</p>
+</section>
+
+</main>
+
+<footer>
+            <h2>Hubungi Saya</h2>
+        <div class="sosmed">
+            <a href="https://github.com/rezaarap-bot">GitHub</a>
+            <a href="https://www.instagram.com/4__raff?mdxt=YXF2ZXBubGpxMWo5">Instagram</a>
+        </div>
+         ©️ 2026 Andi Asyraf Reza | Website Portofolio
+</footer>
+
+</body>
+</html>
